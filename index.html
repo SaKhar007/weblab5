@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab Work - Option 5</title>
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        div, header, footer {
+            border: 1px solid;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: monospace, 'Courier New', Courier, monospace;
+            font-size: 18px;
+            background-color: rgb(69, 50, 46);
+            color: rgb(189, 181, 179);
+            margin: 0;
+            padding: 10px;
+        }
+
+        a {
+            color: rgb(189, 181, 179);
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:hover {
+            color: rgb(190, 125, 128);
+            text-decoration: underline;
+        }
+
+        .flex-container::after,
+        .left::after,
+        .flex-container3::after,
+        .right::after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+
+        .flex-container {
+            width: 100%;
+            margin-top: 20px;
+            margin-bottom: 20px;
+        }
+
+        .left {
+            float: left;
+            width: 49%;
+            margin-right: 2%;
+        }
+
+        .left .second {
+            float: left;
+            width: 48%;
+            margin-right: 4%;
+            text-align: left;
+        }
+
+        .left .third {
+            float: left;
+            width: 48%;
+            text-align: left;
+        }
+
+        .right {
+            float: left;
+            width: 49%;
+        }
+
+        .fourth img {
+            display: block;
+            margin: auto;
+            max-width: 100%;
+            height: auto;
+            cursor: pointer;
+        }
+        .fourth {
+            margin: auto;
+            text-align: center;
+            padding-bottom: 10px;
+        }
+
+        .flex-container3 {
+            width: 100%;
+        }
+
+        .fifth {
+            float: left;
+            width: 48%;
+            margin-right: 4%;
+        }
+
+        .sixth {
+            float: left;
+            width: 48%;
+        }
+
+        header {
+            text-align: left;
+            padding: 10px;
+            width: 100%;
+            display: block;
+            overflow: hidden;
+        }
+
+        footer {
+            text-align: right;
+            padding: 10px;
+            margin-top: 20px;
+            clear: both;
+        }
+
+
+        .js-form {
+            margin-top: 10px;
+            padding: 10px;
+            border: 1px dashed #bdb5b3;
+        }
+        .js-form input {
+            background: #333;
+            color: #fff;
+            border: 1px solid #777;
+            padding: 5px;
+            width: 100%;
+            margin-bottom: 5px;
+        }
+        .js-form button {
+            background: rgb(190, 125, 128);
+            color: #fff;
+            border: none;
+            padding: 5px 10px;
+            cursor: pointer;
+            width: 100%;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+            color: white;
+        }
+        td {
+            border: 1px solid white;
+            padding: 5px;
+            text-align: center;
+        }
+
+        @media screen and (max-width: 768px) {
+            .left, .right, .second, .third, .fourth, .fifth, .sixth {
+                width: 100% !important;
+                float: none;
+                margin-right: 0;
+                margin-left: 0;
+                margin-bottom: 20px;
+                height: auto;
+            }
+
+            .flex-container, .flex-container3 {
+                width: 100%;
+                display: block;
+            }
+
+            .second ul li {
+                text-align: center;
+                border-bottom: 1px solid #bdb5b3;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header id="block1">
+    <p>Curabitur vel lacus sodales, hendrerit tortor sed, rutrum lorem. Integer iaculis pulvinar diam, sed posuere justo lobortis at. Fusce egestas ipsum magna. Ut lacinia hendrerit dapibus. Suspendisse viverra sit amet urna quis dignissim. Suspendisse porttitor eu nulla et suscipit. Pellentesque in enim sodales diam pellentesque faucibus.</p>
+</header>
+
+<div class="flex-container">
+    <div class="left">
+        <div class="second">
+            <ul>
+                <li><a href="secondsite.html">Go to second page</a></li>
+                <li><a href="thirdpage.html">Cool bear</a></li>
+                <li><a href="https://www.youtube.com/" target ="_blank">Youtube</a></li>
+                <li><a href="https://www.twitch.tv/" target="_blank">Twitch</a></li>
+                <li><a href="https://open.spotify.com/" target="_blank">Spotify</a></li>
+            </ul>
+        </div>
+        <div class="third">
+            <p>Nunc tempor molestie semper. Sed eget lacinia diam, vel porta velit. Mauris sodales condimentum ligula in laoreet. Vivamus pretium sed urna eu porta. Pellentesque et magna lobortis, sollicitudin neque eget, ornare libero. Cras tempus magna et eros sodales, in dapibus orci vulputate. Nam tellus sapien, dictum sed enim ut, imperdiet congue risus. Ut consequat nibh sed ultrices bibendum. Cras bibendum erat vel purus pulvinar convallis. Sed dictum congue fermentum.</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod necessitatibus magni ea, ipsum sequi, eaque harum deleniti sapiente minus ut ex maxime veniam quasi! Voluptatibus aliquid dolore ratione distinctio laudantium.</p>
+        </div>
+    </div>
+
+    <div class="right">
+        <div class="fourth" id="block4">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbF_w7t-3tCtKqchnU2CyQKRe50RTL-gCmpQ&s" alt="skebob" usemap="#skebob" id="imgBlock4">
+            <map name="skebob">
+                <area shape="rect" coords="83,69,92,79" href="https://ecampus.kpi.ua/uk" target="_blank">
+                <area shape="rect" coords="100,64,122,76" href="https://www.dota2.com/home" target="_blank">
+            </map>
+            <br>
+        </div>
+
+        <div class="flex-container3">
+            <div class="fifth" id="block5">
+                <p>Nunc tempor molestie semper. Sed eget lacinia diam, vel porta velit. Mauris sodales condimentum ligula in laoreet. Vivamus pretium sed urna eu porta. Pellentesque et magna lobortis, sollicitudin neque eget, ornare libero. Cras tempus magna et eros sodales, in dapibus orci vulputate. Nam tellus sapien, dictum sed enim ut, imperdiet congue risus. Ut consequat nibh sed ultrices bibendum. Cras bibendum erat vel purus pulvinar convallis. Sed dictum congue fermentum.</p>
+            </div>
+            <div class="sixth" id="block6">
+                <p>Nunc tempor molestie semper. Sed eget lacinia diam, vel porta velit. Mauris sodales condimentum ligula in laoreet. Vivamus pretium sed urna eu porta. Pellentesque et magna lobortis, sollicitudin neque eget, ornare libero. Cras tempus magna et eros sodales, in dapibus orci vulputate. Nam tellus sapien, dictum sed enim ut, imperdiet congue risus. Ut consequat nibh sed ultrices bibendum. Cras bibendum erat vel purus pulvinar convallis. Sed dictum congue fermentum.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>19.09.2025</p>
+</footer>
+
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+
+        const block1 = document.getElementById('block1');
+        const block4 = document.getElementById('block4');
+        const block5 = document.getElementById('block5');
+        const block6 = document.getElementById('block6');
+        const imgBlock4 = document.getElementById('imgBlock4');
+
+
+        const content1 = block1.innerHTML;
+        const content6 = block6.innerHTML;
+        block1.innerHTML = content6;
+        block6.innerHTML = content1;
+
+
+        function setupCircleAreaCalculator() {
+
+            const container = document.createElement('div');
+            container.className = 'js-form';
+            container.style.marginTop = '10px';
+
+            container.innerHTML = `
+                    <p><strong>Обчислення площі кола:</strong></p>
+                    <input type="number" id="radiusInput" placeholder="Введіть радіус R">
+                    <button id="btnCalcArea">Обчислити площу</button>
+                    <div id="areaResult" style="margin-top: 10px; font-weight: bold;"></div>
+                `;
+
+
+            block5.appendChild(container);
+
+
+            document.getElementById('btnCalcArea').addEventListener('click', () => {
+                const rValue = document.getElementById('radiusInput').value;
+                const R = parseFloat(rValue);
+                const resultDiv = document.getElementById('areaResult');
+
+                if (!isNaN(R) && R > 0) {
+                    const area = Math.PI * Math.pow(R, 2);
+                    resultDiv.innerHTML = `Площа кола (R=${R}) = ${area.toFixed(2)}`;
+                    resultDiv.style.color = "lightgreen";
+                } else {
+                    resultDiv.innerHTML = "Будь ласка, введіть коректний радіус";
+                    resultDiv.style.color = "salmon";
+                }
+            });
+        }
+        setupCircleAreaCalculator();
+
+        function setCookie(name, value, days) {
+            let expires = "";
+            if (days) {
+                const date = new Date();
+                date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));
+                expires = "; expires=" + date.toUTCString();
+            }
+            document.cookie = name + "=" + (value || "")  + "; path=/";
+        }
+
+        function getCookie(name) {
+            const nameEQ = name + "=";
+            const ca = document.cookie.split(';');
+            for(let i=0;i < ca.length;i++) {
+                let c = ca[i];
+                while (c.charAt(0)==' ') c = c.substring(1,c.length);
+                if (c.indexOf(nameEQ) == 0) return c.substring(nameEQ.length,c.length);
+            }
+            return null;
+        }
+
+        function eraseCookie(name) {
+            document.cookie = name +'=; Path=/; Expires=Thu, 01 Jan 1970 00:00:01 GMT;';
+        }
+
+
+        const cookieName = 'minDigitResult';
+        const savedValue = getCookie(cookieName);
+
+        const task3Container = document.createElement('div');
+        task3Container.className = 'js-form';
+        task3Container.style.marginTop = '10px';
+        block5.appendChild(task3Container);
+
+        if (savedValue) {
+
+            task3Container.style.display = 'none';
+
+            const userKeep = confirm(`У Cookies збережена інформація: "${savedValue}". \nБажаєте зберегти ці дані? \n(ОК - зберегти, Скасувати - видалити)`);
+
+            if (userKeep) {
+
+                alert("Cookies наявні. Для оновлення даних необхідне перезавантаження веб-сторінки.");
+            } else {
+
+                eraseCookie(cookieName);
+                location.reload();
+            }
+
+        } else {
+
+            task3Container.innerHTML = `
+                    <p><strong>Знайти мінімальну цифру:</strong></p>
+                    <input type="number" id="minDigitInput" placeholder="Введіть натуральне число">
+                    <button id="btnFindMin">Знайти</button>
+                `;
+
+            document.getElementById('btnFindMin').addEventListener('click', () => {
+                const val = document.getElementById('minDigitInput').value;
+
+                if (val && Number(val) > 0) {
+                    const digits = val.split('').map(Number);
+                    const minDigit = Math.min(...digits);
+
+                    alert(`Мінімальна цифра у числі ${val} — це ${minDigit}`);
+                    setCookie(cookieName, minDigit, 1);
+                    location.reload();
+                } else {
+                    alert("Будь ласка, введіть коректне натуральне число!");
+                }
+            });
+        }
+
+
+        const savedColor = localStorage.getItem('block6Color');
+        if (savedColor) {
+            block6.style.color = savedColor;
+        }
+
+       
+        const colorForm = document.createElement('div');
+        colorForm.className = 'js-form';
+        colorForm.innerHTML = `
+                <p>Введіть колір (напр. 'orange', '#ff0000') і <strong>виділіть текст</strong> мишкою:</p>
+                <input type="text" id="colorInput" value="yellow">
+            `;
+        block6.appendChild(colorForm);
+
+        const colorInput = document.getElementById('colorInput');
+
+        colorInput.addEventListener('select', () => {
+            const newColor = colorInput.value;
+            block6.style.color = newColor;
+            localStorage.setItem('block6Color', newColor);
+        });
+
+
+        localStorage.removeItem('tableBlock4');
+
+        let formVisible = false;
+
+        function showTableForm() {
+            if (formVisible) return;
+            formVisible = true;
+
+            const formDiv = document.createElement('div');
+            formDiv.className = 'js-form';
+            formDiv.innerHTML = `
+                    <p>Створити таблицю:</p>
+                    <input type="number" id="tableCells" placeholder="Кількість клітинок">
+                    <button id="btnGenTable">Зберегти таблицю</button>
+                `;
+            block4.appendChild(formDiv);
+
+            document.getElementById('btnGenTable').addEventListener('click', () => {
+                const count = parseInt(document.getElementById('tableCells').value);
+                if (!count || count <= 0) return;
+
+                let tableHTML = '<table><tbody>';
+
+                if (count % 2 !== 0) {
+                    tableHTML += '<tr>';
+                    for(let i=1; i<=count; i++) tableHTML += `<td>${i}</td>`;
+                    tableHTML += '</tr>';
+                } else {
+                    const half = count / 2;
+                    tableHTML += '<tr>';
+                    for(let i=1; i<=half; i++) tableHTML += `<td>${i}</td>`;
+                    tableHTML += '</tr><tr>';
+                    for(let i=half+1; i<=count; i++) tableHTML += `<td>${i}</td>`;
+                    tableHTML += '</tr>';
+                }
+                tableHTML += '</tbody></table>';
+
+                localStorage.setItem('tableBlock4', tableHTML);
+                block4.insertAdjacentHTML('beforeend', tableHTML);
+            });
+        }
+
+        imgBlock4.addEventListener('mouseout', showTableForm);
+        imgBlock4.addEventListener('click', showTableForm);
+    });
+</script>
+</body>
+</html>
